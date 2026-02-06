@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f8fa;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* LEFT PANEL */
+.sidebar {
+  width: 280px;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.recipe-item {
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.recipe-item:hover {
+  background: #f0f2f5;
+}
+
+.recipe-item.active {
+  background: #e6f0ff;
+  font-weight: bold;
+}
+
+/* RIGHT PANEL */
+.content {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.section h4 {
+  margin-bottom: 8px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 4px;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+.section ul li {
+  margin-bottom: 4px;
+}
+
+.section ul li::marker {
+  color: #4b5563;
+}
+
+.warning {
+  background: #fff5f5;
+  border-left: 4px solid #dc2626;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  list-style: none;
+}
+
